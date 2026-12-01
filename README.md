@@ -7,18 +7,18 @@
 <p align="center"> <strong>Electronics & Robotics Engineer | Embedded Systems | Automation</strong> </p>
 
 <!-- About section -->
-✨ My name is **Ioannis**, and I'm an Electronics Engineer with professional experience in commercial electronics design, embedded firmware and hardware/software integration. I recently completed an MSc in Electronics and Robotics, further developing my experience in robotics, simulation and intelligent systems.
+✨ My name is **Ioannis**, an electronics engineer working across PCB design, embedded firmware and hardware/software integration, with a growing focus on robotics, simulation and intelligent systems.
 
 ## 🌟 About Me
-- 🎓 Recently completed an **MSc in Electronics and Robotics**.
-- 🤖 Particularly interested in robotics, mechatronics and automation.
-- 🧭 Hands-on experience with ROS 2, Gazebo, and SLAM through MSc robotics coursework and dissertation research.
-- 🔌 Professional experience in **commercial electronics design, PCB development** and **embedded systems**.
-- 💻 Experience developing **embedded firmware in C** and **Windows applications in C#/.NET**.
-- 🔗 Experienced in integrating **hardware, firmware** and **software** into complete products.
-- 🛠️ Familiar with **CAD (Fusion 360)** and a range of hardware and software development tools.
-- 💻 Programming experience with **C, C#, Python and C++**, alongside **Bash, Lua, HTML and CSS**.
-- 💡 I enjoy tackling challenging engineering problems and learning new technologies through practical projects.
+- 🔌 Nearly eight years designing **commercial electronics**, from schematics and **PCB layout** through to production.
+- 🔧 **Embedded firmware in C** for microcontrollers, from peripheral drivers to communication protocols.
+- 🔗 Integrating **hardware, firmware and software** into complete products, including Windows configuration tools in **C#/.NET**.
+- 🐧 **Embedded Linux** on Raspberry Pi SBCs, including devicetree overlays and Bash scripting.
+- 🧭 **ROS 2, SLAM and Gazebo** on a real mobile robot through my MSc dissertation.
+- 📄 First-author paper accepted at **ECoR 2026** on terrain-adaptive control for agricultural robots, using NVIDIA Isaac Sim and PyChrono.
+- 🛠️ **CAD in Fusion 360**, from 3D-printed prototypes to injection-moulded enclosures.
+- ⌨️ Languages: **C, C++, C#, Python**, plus Bash, Lua, HTML and CSS.
+- 🎓 **MSc in Electronics and Robotics** (Distinction).
 
 ## 🚀 Featured Project
 [CoppeliaSim Motion Planning](https://github.com/io4nn1s/coppeliasim-motion-planning)
@@ -29,6 +29,8 @@ A robotic manipulation simulation demonstrating motion planning, collision avoid
 [E-Paper Demo](https://github.com/io4nn1s/E-Paper) — Embedded C driver demo for a monochrome E-Paper display on an ATmega328p microcontroller, built during my time at Midas Displays.
 
 [Arduino Libraries](https://github.com/io4nn1s/Arduino) — A small collection of Arduino display-driver libraries written during my time at Midas Displays.
+
+[GT9110 Touch Driver DT Overlay](https://gist.github.com/io4nn1s/20137898885209589e3f3bcff81453b4) — Device Tree overlay enabling a Goodix GT9110/GT911 touch controller on a Raspberry Pi over I2C.
 
 More robotics, electronics and embedded systems projects will be added here as they are completed.
 
